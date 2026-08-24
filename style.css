@@ -1,0 +1,115 @@
+body{
+  font-family: sans-serif;
+  margin: 0;
+  background-color:#485c3d ;
+}
+
+/*Зроби цей сайт красивим 😉*/
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background-color: #1f2d1b;
+}
+
+.logo {
+    height: 90px;
+    width: auto;
+}
+
+header h1 {
+    color: #f0d9a0;
+    font-size: 32px;
+    margin: 0;
+    font-family: Georgia, serif;
+}
+
+header nav {
+    display: flex;
+    gap: 25px;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+header a:hover {
+    color: #d4af37;
+    transform: scale(1.1);
+}
+
+
+footer {
+    background-color: #1f2d1b;
+    padding: 25px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+footer h4 {
+    color: white;
+    font-size: 16px;
+    margin: 0;
+    font-weight: normal;
+}
+
+main {
+    padding: 50px 30px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.harry,
+.ron,
+.hermyona {
+    width: 280px;
+    padding: 20px;
+    background-color: #f4e7c5;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+    transition: 0.3s;
+}
+
+.harry img,
+.ron img,
+.hermyona img {
+    width: 180px;
+    height: 220px;
+    border-radius: 10px;
+}
+
+
+.harry h3,
+.ron h3,
+.hermyona h3 {
+    font-size: 24px;
+    color: #485c3d;
+    margin: 15px 0 10px;
+}
+
+.harry p,
+.ron p,
+.hermyona p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #333;
+}
+
+.harry:hover,
+.ron:hover,
+.hermyona:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+}
+
+
+
